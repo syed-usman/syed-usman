@@ -1,6 +1,6 @@
 ### Hi, I'm Usman 👋
 
-I'm a Senior Infrastructure Engineer at **Multiverse** in Berlin. Before that I was a Software Architect at **relayr** (Munich Re), where I spent two years as tech lead of eight engineers.
+I'm a Senior Infrastructure Engineer at **Multiverse** in Berlin. Before that I was a Solutions Architect at **relayr** (Munich Re), where I spent two years as tech lead of eight engineers.
 
 For about ten years I've built the things other teams run on: IoT products with their own hardware, client platforms on AWS and Azure, and now the Kubernetes platform behind hands-on data and coding courses for more than 10,000 learners. These days almost all of my infrastructure work goes through AI agents, and a good part of my job is the guardrails that keep them safe.
 
