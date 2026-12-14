@@ -18,13 +18,36 @@ For about ten years I've built the things other teams run on: IoT products with 
 - [We had backups, but we'd never restored one](https://syed-usman.github.io/2026-10-29/a-backup-counts-once-restored/)
 - [Why our load test kept failing at 170 users](https://syed-usman.github.io/2026-10-28/the-200-user-wall/)
 
-#### On the side
+#### Open source
 
-[**Headroom**](https://github.com/syed-usman/headroom), a native macOS app that explains where all that "System Data" disk space went and gets it back safely, with a quarantine you can undo.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/syed-usman/deckhand"><img src="https://raw.githubusercontent.com/syed-usman/deckhand/main/docs/art/social.png" alt="Deckhand" /></a>
+<b><a href="https://github.com/syed-usman/deckhand">Deckhand</a></b>: code with Claude on a Steam Deck with no keyboard. Push-to-talk prompts, a trackpad prompt ring and button approvals for Claude Code.<br/>
+<sub>Electron · Python · on-device Whisper</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/syed-usman/headroom"><img src="https://raw.githubusercontent.com/syed-usman/headroom/main/docs/assets/social.png" alt="Headroom" /></a>
+<b><a href="https://github.com/syed-usman/headroom">Headroom</a></b>: a native macOS app that explains where all that "System Data" went and gets it back safely, with a quarantine you can undo.<br/>
+<sub>Swift · SwiftUI · APFS</sub> · <code>brew install --cask syed-usman/headroom/headroom</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/syed-usman/jupyterhub-kubernetes-dashboard"><img src="https://raw.githubusercontent.com/syed-usman/jupyterhub-kubernetes-dashboard/main/docs/images/social.png" alt="JupyterHub Kubernetes Dashboard" /></a>
+<b><a href="https://github.com/syed-usman/jupyterhub-kubernetes-dashboard">JupyterHub Kubernetes Dashboard</a></b>: an operations dashboard for Zero to JupyterHub. User servers, nodes, spawn times and what needs attention, in one helm install. <a href="https://syed-usman.github.io/jupyterhub-kubernetes-dashboard/">Live demo</a><br/>
+<sub>Python · FastAPI · React · Helm</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/syed-usman/kubernetes-infra"><img src="https://raw.githubusercontent.com/syed-usman/kubernetes-infra/main/docs/images/social.png" alt="kubernetes-infra" /></a>
+<b><a href="https://github.com/syed-usman/kubernetes-infra">kubernetes-infra</a></b>: a production-style Kubernetes platform on your laptop in one command, plus a tested Helm chart for your services.<br/>
+<sub>kind · Gateway API · Prometheus · Grafana · Loki</sub>
+</td>
+</tr>
+</table>
 
-```sh
-brew install --cask syed-usman/headroom/headroom
-```
+If one of these saved you some time, you can <a href="https://buymeacoffee.com/syedusman">buy me a coffee</a> ☕
 
 #### What I work with
 
