@@ -25,30 +25,30 @@ Logos, screenshots and more on my site's [Projects page](https://syed-usman.gith
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://syed-usman.github.io/kubernetes-infra/"><img src="https://raw.githubusercontent.com/syed-usman/kubernetes-infra/main/docs/images/social.png" alt="kubernetes-infra" /></a>
-<img src="https://raw.githubusercontent.com/syed-usman/syed-usman.github.io/main/src/assets/projects/kubernetes-infra-logo.svg" width="22" height="22" align="top" alt="" /> <b><a href="https://syed-usman.github.io/kubernetes-infra/">kubernetes-infra</a></b>: a production-style Kubernetes platform on your laptop in one command, plus a tested Helm chart for your services.<br/>
-<sub>kind · Gateway API · Prometheus · Grafana · Loki</sub><br/>
-<a href="https://syed-usman.github.io/kubernetes-infra/">Website</a> · <a href="https://github.com/syed-usman/kubernetes-infra">Code</a>
+<a href="https://syed-usman.github.io/deckhand/"><img src="https://raw.githubusercontent.com/syed-usman/deckhand/main/docs/art/social.png" alt="Deckhand" /></a>
+<img src="https://raw.githubusercontent.com/syed-usman/deckhand/main/build/icon.png" width="22" height="22" align="top" alt="" /> <b><a href="https://syed-usman.github.io/deckhand/">Deckhand</a></b>: code with Claude on a Steam Deck with no keyboard. Push-to-talk prompts, button approvals and a side panel that follows Claude's plan.<br/>
+<sub>Electron · Python · on-device Whisper</sub><br/>
+<a href="https://syed-usman.github.io/deckhand/">Website</a> · <a href="https://github.com/syed-usman/deckhand">Code</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://syed-usman.github.io/jupyterhub-kubernetes-dashboard/"><img src="https://raw.githubusercontent.com/syed-usman/jupyterhub-kubernetes-dashboard/main/docs/images/social.png" alt="JupyterHub Kubernetes Dashboard" /></a>
-<img src="https://raw.githubusercontent.com/syed-usman/jupyterhub-kubernetes-dashboard/main/docs/images/logo.svg" width="22" height="22" align="top" alt="" /> <b><a href="https://syed-usman.github.io/jupyterhub-kubernetes-dashboard/">JupyterHub Kubernetes Dashboard</a></b>: an operations dashboard for Zero to JupyterHub. User servers, nodes, spawn times and what needs attention, in one helm install.<br/>
-<sub>Python · FastAPI · React · Helm</sub><br/>
-<a href="https://syed-usman.github.io/jupyterhub-kubernetes-dashboard/">Live demo</a> · <a href="https://github.com/syed-usman/jupyterhub-kubernetes-dashboard">Code</a>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://syed-usman.github.io/headroom/"><img src="https://raw.githubusercontent.com/syed-usman/headroom/main/docs/assets/social.png" alt="Headroom" /></a>
 <img src="https://raw.githubusercontent.com/syed-usman/headroom/main/docs/assets/icon.png" width="22" height="22" align="top" alt="" /> <b><a href="https://syed-usman.github.io/headroom/">Headroom</a></b>: a native macOS app that explains where all that "System Data" went and gets it back safely, with a quarantine you can undo.<br/>
 <sub>Swift · SwiftUI · APFS</sub> · <code>brew install --cask syed-usman/headroom/headroom</code><br/>
 <a href="https://syed-usman.github.io/headroom/">Website</a> · <a href="https://github.com/syed-usman/headroom">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://syed-usman.github.io/deckhand/"><img src="https://raw.githubusercontent.com/syed-usman/deckhand/main/docs/art/social.png" alt="Deckhand" /></a>
-<img src="https://raw.githubusercontent.com/syed-usman/deckhand/main/build/icon.png" width="22" height="22" align="top" alt="" /> <b><a href="https://syed-usman.github.io/deckhand/">Deckhand</a></b>: code with Claude on a Steam Deck with no keyboard. Push-to-talk prompts, button approvals and a side panel that follows Claude's plan.<br/>
-<sub>Electron · Python · on-device Whisper</sub><br/>
-<a href="https://syed-usman.github.io/deckhand/">Website</a> · <a href="https://github.com/syed-usman/deckhand">Code</a>
+<a href="https://syed-usman.github.io/jupyterhub-kubernetes-dashboard/"><img src="https://raw.githubusercontent.com/syed-usman/jupyterhub-kubernetes-dashboard/main/docs/images/social.png" alt="JupyterHub Kubernetes Dashboard" /></a>
+<img src="https://raw.githubusercontent.com/syed-usman/jupyterhub-kubernetes-dashboard/main/docs/images/logo.svg" width="22" height="22" align="top" alt="" /> <b><a href="https://syed-usman.github.io/jupyterhub-kubernetes-dashboard/">JupyterHub Kubernetes Dashboard</a></b>: an operations dashboard for Zero to JupyterHub. User servers, nodes, spawn times and what needs attention, in one helm install.<br/>
+<sub>Python · FastAPI · React · Helm</sub><br/>
+<a href="https://syed-usman.github.io/jupyterhub-kubernetes-dashboard/">Live demo</a> · <a href="https://github.com/syed-usman/jupyterhub-kubernetes-dashboard">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://syed-usman.github.io/kubernetes-infra/"><img src="https://raw.githubusercontent.com/syed-usman/kubernetes-infra/main/docs/images/social.png" alt="kubernetes-infra" /></a>
+<img src="https://raw.githubusercontent.com/syed-usman/syed-usman.github.io/main/src/assets/projects/kubernetes-infra-logo.svg" width="22" height="22" align="top" alt="" /> <b><a href="https://syed-usman.github.io/kubernetes-infra/">kubernetes-infra</a></b>: a production-style Kubernetes platform on your laptop in one command, plus a tested Helm chart for your services.<br/>
+<sub>kind · Gateway API · Prometheus · Grafana · Loki</sub><br/>
+<a href="https://syed-usman.github.io/kubernetes-infra/">Website</a> · <a href="https://github.com/syed-usman/kubernetes-infra">Code</a>
 </td>
 </tr>
 </table>
